@@ -1,6 +1,6 @@
 ---
 batch: 8
-status: draft
+status: ready
 mold: bb-6cav-oval-x2
 profile: body
 parent: 7
@@ -12,7 +12,7 @@ superfat_pct: 7
 water_pct: 38
 oils: { olive: 45, coconut_76: 20, shea_butter: 15, cocoa_butter: 10, castor: 10 }
 lye_g: 117
-soapcalc_confirmed: false
+soapcalc_confirmed: true
 fill_pct: 93.6
 fragrance:
   - { id: bb-caffe-latte, g: 18 }
@@ -22,7 +22,7 @@ yield: { bars: 12, cut_in: null }
 # Caffe Latte Butter Bar
 
 ### Two Brambleberry 6-Cavity Ovals — Cold Process
-### Batch #8 — Draft
+### Batch #8 — Ready
 
 > **Mold:** two Brambleberry 6-Cavity Oval molds, poured as one batch (3.5" × 2.5" × 1" per cavity)
 > **Yield:** 12 bars | **Cure:** 6–8 weeks (4 minimum) | **Active:** ~1 hour
@@ -39,7 +39,7 @@ yield: { bars: 12, cut_in: null }
 | Cocoa butter | 88g | 10% — **unrefined wafers, not deodorized**; its scent is part of the bar |
 | Castor oil | 88g | 10% — lather |
 | Distilled water | 334g | 38% of oils |
-| Sodium hydroxide (lye) | 117g | 45/20/15/10/10 @ 7% SF, 880g oils — **confirm on SoapCalc before pouring** |
+| Sodium hydroxide (lye) | 117g | SoapCalc-confirmed (117.38); 45/20/15/10/10 @ 7% SF, 880g oils |
 | Sodium lactate | 10ml | Into the cooled lye solution |
 | Kaolin clay | 18g | Stick-blend into the oils before the lye |
 | Caffe Latte FO | 18g | 2% — light. Bramble Berry; **mild acceleration** — staged before trace, hand-stirred in |
@@ -50,7 +50,7 @@ yield: { bars: 12, cut_in: null }
 >
 > **SoapCalc entries for the cross-check:** Olive Oil 45% · Coconut Oil, 76 deg 20% · Shea Butter 15% (not "Shea Oil, fractionated") · Cocoa Butter 10% · Castor Oil 10% — 880g oils, 7% superfat, water as 38% of oils. The calculator gives 117.37g before rounding.
 >
-> **Lye confirmed on SoapCalc:** ___g (fill in when you check).
+> **Lye confirmed on SoapCalc:** 117.38g on 2026-12-04, rounded to 117g. Entered into SoapCalc by Claude through Chrome at Brian's request; Brian reviewed the summary (oils, water 334.40g, NaOH 117.38g) and approved.
 
 ## Instructions
 
