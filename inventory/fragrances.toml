@@ -133,8 +133,8 @@ label = "Caffe Latte"
 brand = "Brambleberry"
 kind = "fragrance oil"
 initial_g = 57 # 2 oz
-used = []
-remaining_g = 57
+used = [{ batch = 8, g = 18 }]
+remaining_g = 39
 vanillin = "none"
 max_usage_pct = "unknown"
 behavior = """

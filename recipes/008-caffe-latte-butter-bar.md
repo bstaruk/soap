@@ -1,11 +1,11 @@
 ---
 batch: 8
-status: ready
+status: curing
 mold: bb-6cav-oval-x2
 profile: body
 parent: 7
 created: 2026-12-04
-poured:
+poured: 2026-12-04
 cut:
 oils_g: 880
 superfat_pct: 7
@@ -105,3 +105,10 @@ Set both oval molds side by side on a flat surface. No prep.
 ## Batch Notes
 
 ## Outcome
+
+- **Poured** 2026-12-04, a day earlier than planned, exactly as written. Every weight matched the recipe: 880g oils, 334g water, 117g lye, 10ml sodium lactate, 18g kaolin, 18g Caffe Latte. Fragrance ledger debited 18g; 39g left in the bottle.
+- **Trace:** smooth, no rush. The Caffe Latte at 2% did not noticeably accelerate on the butter blend; light trace, fragrance hand-stirred in, poured without hurrying.
+- **Fill: the batch came up short.** It filled **10½ of the 12 cavities** — ten full, one about half, one empty. Each was filled just under the rim, as the recipe said, and the pot was scraped clean, so this is not batter left behind or a spill. The calculator put the batch at 93.6% of the two molds (1348 ml of batter against 12 × 120 ml), which should have filled all 12 to just under the rim.
+- **What that means is not settled.** Batch #7 went the other way: 1071g of oils overfilled all 12 cavities with batter left over, which is what led to the 120 ml cavity measurement. Batch #8 at 880g underfilled them by about a bar and a half. Both are oval pours of the same blend, so something in the fill math for these molds is still off: the 120 ml cavity figure (one cavity of one mold, measured with water), or the calculator's batter volume for the butter blend. One batch is not enough to say which, and neither number should change on this alone.
+- **For the next retro (unmold):** **weigh the bars.** Weigh one full bar, and all of them together, and note the half bar separately. Everything weighed in went into the molds (880 + 334 + 117 + 18 + 18g plus 10ml sodium lactate — roughly 1,380g, a sum of the recipe weights, not a scale reading), so the weight of a full bar shows how much batter one cavity really holds — which is the number the next oval batch should be sized from. Then record the unmold date (the cure clock starts there), the real yield (expected: 10 full bars and 1 half bar), and whether they released as cleanly as Batch #7's.
+- **When cured:** a *cured* `retro` for the verdict — how much coffee came through at 2%, whether the cocoa butter still reads underneath, the color against Batch #7's ivory (one review said Caffe Latte browns a little), and otherwise the same hardness / lather / skin-feel check as Batch #7.
