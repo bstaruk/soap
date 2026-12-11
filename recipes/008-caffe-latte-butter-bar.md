@@ -6,7 +6,7 @@ profile: body
 parent: 7
 created: 2026-12-04
 poured: 2026-12-04
-cut:
+cut: 2026-12-06
 oils_g: 880
 superfat_pct: 7
 water_pct: 38
@@ -16,7 +16,7 @@ soapcalc_confirmed: true
 fill_pct: 93.6
 fragrance:
   - { id: bb-caffe-latte, g: 18 }
-yield: { bars: 12, cut_in: null }
+yield: { bars: 11, cut_in: null }
 ---
 
 # Caffe Latte Butter Bar
@@ -112,3 +112,8 @@ Set both oval molds side by side on a flat surface. No prep.
 - **What that means is not settled.** Batch #7 went the other way: 1071g of oils overfilled all 12 cavities with batter left over, which is what led to the 120 ml cavity measurement. Batch #8 at 880g underfilled them by about a bar and a half. Both are oval pours of the same blend, so something in the fill math for these molds is still off: the 120 ml cavity figure (one cavity of one mold, measured with water), or the calculator's batter volume for the butter blend. One batch is not enough to say which, and neither number should change on this alone.
 - **For the next retro (unmold):** **weigh the bars.** Weigh one full bar, and all of them together, and note the half bar separately. Everything weighed in went into the molds (880 + 334 + 117 + 18 + 18g plus 10ml sodium lactate — roughly 1,380g, a sum of the recipe weights, not a scale reading), so the weight of a full bar shows how much batter one cavity really holds — which is the number the next oval batch should be sized from. Then record the unmold date (the cure clock starts there), the real yield (expected: 10 full bars and 1 half bar), and whether they released as cleanly as Batch #7's.
 - **When cured:** a *cured* `retro` for the verdict — how much coffee came through at 2%, whether the cocoa butter still reads underneath, the color against Batch #7's ivory (one review said Caffe Latte browns a little), and otherwise the same hardness / lather / skin-feel check as Batch #7.
+- **Unmolded** 2026-12-06, about 36 hours in the mold. **Every bar released cleanly**, as Batch #7's did, with no freezer: **10 full bars and the half bar**, recorded as a yield of 11 (one of them half-height). Curing on the shelf.
+- **Not weighed.** Brian can't weigh anything from this batch, so the per-cavity batter weight this retro was meant to capture doesn't exist. Batch #8's fill question (the 120 mL cavity figure, or the calculator's batter volume for the butter blend) stays open, and the measurement moves to the next oval batch (below).
+- **Scent at unmold:** "it smells lovely." The Caffe Latte at 2% is clearly there at unmold; whether it holds through the cure is the cured retro's question.
+- **Cure clock started 2026-12-06.** Earliest usable **2027-01-03** (4 weeks); fuller cure **2027-01-17 to 2027-01-31** (6–8 weeks).
+- **For the next oval batch: Batch #7's size, and weigh the overage.** Brian's plan, decided 2026-12-10: go back to **1071g of oils** across both ovals (Batch #7's size), fill all 12 cavities to the brim, then scrape what's left into a container tared beforehand and **weigh it**. Batch #7 at 1071g overfilled with the leftover never weighed; Batch #8 at 880g filled 10½. A weighed overage from 1071g gives the batch size that actually fills twelve cavities, which is the number later oval batches get sized from. It replaces the bar weight Batch #8 couldn't give. For `formulate`: at this size the calculator says **OVERFLOWS** (Batch #7 computes 112.3% of the measured cavities). That is deliberate. It's a measured overage, so the recipe should say so plainly and carry `overflowed: true` (the lint requires the flag when a recipe's fill is over the ceiling), not be shrunk back to the 92–95% target. The fragrance for that batch isn't chosen yet, and it isn't being made today.
