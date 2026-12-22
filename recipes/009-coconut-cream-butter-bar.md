@@ -1,6 +1,6 @@
 ---
 batch: 9
-status: draft
+status: ready
 mold: nurture-5lb
 profile: body
 parent: 7
@@ -12,7 +12,7 @@ superfat_pct: 7
 water_pct: 38
 oils: { olive: 45, coconut_76: 20, shea_butter: 15, cocoa_butter: 10, castor: 10 }
 lye_g: 208
-soapcalc_confirmed: false
+soapcalc_confirmed: true
 fill_pct: 92.5
 fragrance:
   - { id: bb-coconut-cream, g: 31 }
@@ -21,7 +21,7 @@ fragrance:
 # Coconut Cream Butter Bar
 
 ### Nurture 5 lb Loaf — Cold Process
-### Batch #9 — Draft
+### Batch #9 — Ready
 
 > **Mold:** Nurture Handmade 5 lb Premium (18" L × 3.5" W × 2.5" H liner cavity)
 > **Yield:** one 18" loaf — bar thickness and count decided at the cut | **Cure:** 6–8 weeks (4 minimum) | **Active:** ~1 hour
@@ -38,7 +38,7 @@ fragrance:
 | Cocoa butter | 156g | 10% — **unrefined wafers, not deodorized**; its scent is part of the bar |
 | Castor oil | 156g | 10% — lather |
 | Distilled water | 593g | 38% of oils |
-| Sodium hydroxide (lye) | 208g | 45/20/15/10/10 @ 7% SF, 1560g oils — **confirm on SoapCalc before pouring** |
+| Sodium hydroxide (lye) | 208g | SoapCalc-confirmed (208.08); 45/20/15/10/10 @ 7% SF, 1560g oils |
 | Sodium lactate | 17ml | Into the cooled lye solution |
 | Kaolin clay | 31g | Stick-blend into the oils before the lye |
 | Coconut Cream FO | 31g | 2% — light. Bramble Berry; first time used here — staged before trace, hand-stirred in |
@@ -51,7 +51,7 @@ fragrance:
 >
 > **SoapCalc entries for the cross-check:** Olive Oil 45% · Coconut Oil, 76 deg 20% · Shea Butter 15% (not "Shea Oil, fractionated") · Cocoa Butter 10% · Castor Oil 10% — 1560g oils, 7% superfat, water as 38% of oils. The calculator gives 208.07g before rounding.
 >
-> **Lye confirmed on SoapCalc:** ___g (fill in when you check).
+> **Lye confirmed on SoapCalc:** 208.08g on 2026-12-22, rounded to 208g. Entered into SoapCalc by Claude through Chrome at Brian's request; Brian was shown the result (oils, water 592.80g, NaOH 208.08g) and approved.
 
 ## Instructions
 
